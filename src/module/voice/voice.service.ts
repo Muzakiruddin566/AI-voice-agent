@@ -111,9 +111,7 @@ export class VoiceService {
     setImmediate(() => this.connect(callId));
   }
 
-  /**
-   * 📞 Trigger outgoing call to a number
-   */
+
   async makeOutgoingCall(toPhoneNumber: string | undefined = '+923077674641') {
     const url = `https://api.twilio.com/2010-04-01/Accounts/${this.twilioSid}/Calls.json`;
     const outGoingUrlCall = `${this.backendURL}/voice/outgoing`;
