@@ -1,0 +1,35 @@
+{
+  "projectName": "AI Voice Agent",
+  "projectDescription": "A progressive Node.js server-side application that integrates the OpenAI Realtime API and Twilio to handle incoming voice calls using SIP. It enables real-time conversational AI experiences over phone calls.",
+  "techStack": [
+    "Node.js",
+    "NestJS",
+    "TypeScript",
+    "OpenAI Realtime API",
+    "Twilio (SIP and Voice)",
+    "ngrok (for local webhook testing)"
+  ],
+  "keyFeatures": [
+    "Accepts incoming phone calls via Twilio phone numbers.",
+    "Routes audio data seamlessly through a SIP connection to OpenAI.",
+    "Utilizes the OpenAI Realtime API via Webhooks for lightning-fast speech-to-speech AI processing.",
+    "Built on top of a robust NestJS architecture for easy scalability and maintenance."
+  ],
+  "targetAudienceForPost": "Developers, AI enthusiasts, Tech Entrepreneurs, Software Engineers",
+  "suggestedPostAngles": [
+    "Building real-time voice AI agents is now easier than ever with the OpenAI Realtime API.",
+    "How to bridge Twilio's reliable telecom infrastructure with OpenAI's cutting-edge AI models.",
+    "The power of NestJS for building scalable and reliable webhook consumer backends.",
+    "Creating a fully functional AI-powered receptionist or conversational agent."
+  ],
+  "hashtags": [
+    "#OpenAI",
+    "#Twilio",
+    "#NestJS",
+    "#Nodejs",
+    "#ArtificialIntelligence",
+    "#SoftwareDevelopment",
+    "#Webhooks",
+    "#VoiceAI"
+  ]
+}
